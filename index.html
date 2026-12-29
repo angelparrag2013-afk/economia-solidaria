@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Economía Solidaria al Alcance | Portal Educativo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0f2942',
+            petrol: '#16425b',
+            emeraldSolid: '#0f766e',
+            mint: '#d1fae5',
+            surface: '#f8fafc',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-slate-800 font-sans antialiased">
+
+  <!-- Header fijo -->
+  <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur border-b border-white/10 text-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#inicio" class="flex items-center gap-3 font-bold text-lg tracking-tight">
+          <span class="w-9 h-9 rounded-full bg-emerald-500 text-navy flex items-center justify-center font-extrabold text-sm">ES</span>
+          <span>Economía Solidaria <span class="text-emerald-400">al Alcance</span></span>
+        </a>
+
+        <!-- Navegación escritorio -->
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#inicio" class="hover:text-emerald-400 transition">Inicio</a>
+          <a href="#que-es" class="hover:text-emerald-400 transition">¿Qué es?</a>
+          <a href="#organizaciones" class="hover:text-emerald-400 transition">Organizaciones</a>
+          <a href="#multimedia" class="hover:text-emerald-400 transition">Multimedia</a>
+          <a href="#quiz" class="hover:text-emerald-400 transition">Quiz</a>
+          <a href="#glosario" class="hover:text-emerald-400 transition">Glosario</a>
+          <a href="#contacto" class="bg-emerald-500 hover:bg-emerald-600 text-navy font-semibold px-4 py-2 rounded-lg transition">Contacto</a>
+        </nav>
+
+        <!-- Botón menú móvil -->
+        <button id="menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg hover:bg-white/10 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy border-t border-white/10 px-4 pb-4 space-y-2 text-sm font-medium">
+      <a href="#inicio" class="block py-2 hover:text-emerald-400">Inicio</a>
+      <a href="#que-es" class="block py-2 hover:text-emerald-400">¿Qué es?</a>
+      <a href="#organizaciones" class="block py-2 hover:text-emerald-400">Organizaciones</a>
+      <a href="#multimedia" class="block py-2 hover:text-emerald-400">Multimedia</a>
+      <a href="#quiz" class="block py-2 hover:text-emerald-400">Quiz</a>
+      <a href="#glosario" class="block py-2 hover:text-emerald-400">Glosario</a>
+      <a href="#contacto" class="block py-2 text-emerald-400 font-semibold">Contacto</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="bg-gradient-to-br from-navy via-petrol to-emeraldSolid text-white py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-block bg-white/10 border border-white/20 text-emerald-200 text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full mb-6">
+        Portal Educativo • Ley 454 de 1998
+      </span>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">
+        Economía Solidaria al Alcance
+      </h1>
+      <p class="mt-6 text-lg sm:text-xl text-slate-200 max-w-2xl mx-auto">
+        Conoce cómo las cooperativas, fondos de empleados y asociaciones mutuales transforman comunidades a través de la cooperación, la equidad y el trabajo conjunto.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#organizaciones" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-navy font-bold px-8 py-3.5 rounded-xl shadow-lg transition">
+          Explorar Organizaciones
+        </a>
+        <a href="#quiz" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-8 py-3.5 rounded-xl transition">
+          Realizar Quiz Interactivo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ¿Qué es la Economía Solidaria? -->
+  <section id="que-es" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy">¿Qué es la Economía Solidaria?</h2>
+        <p class="mt-4 text-slate-600">
+          De acuerdo con la <strong>Ley 454 de 1998</strong>, es un sistema socioeconómico, cultural y ambiental conformado por fuerzas sociales organizadas en formas asociativas sin ánimo de lucro, donde los asociados son simultáneamente aportantes y gestores.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-surface p-7 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xl mb-4">1</div>
+          <h3 class="text-xl font-bold text-navy mb-2">Principios Básicos</h3>
+          <ul class="text-slate-600 text-sm space-y-2 list-disc list-inside">
+            <li>El ser humano por encima del capital.</li>
+            <li>Espíritu de solidaridad, cooperación y ayuda mutua.</li>
+            <li>Administración democrática y participativa.</li>
+            <li>Adhesión voluntaria, responsable y abierta.</li>
+            <li>Autonomía, autodeterminación y autogobierno.</li>
+          </ul>
+        </div>
+
+        <div class="bg-surface p-7 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-sky-100 text-petrol flex items-center justify-center font-bold text-xl mb-4">2</div>
+          <h3 class="text-xl font-bold text-navy mb-2">Ley 454 de 1998</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Establece el marco conceptual de la economía solidaria en Colombia, crea la <strong>Superintendencia de la Economía Solidaria</strong> y el Consejo Nacional de la Economía Solidaria (CONES), fortaleciendo la vigilancia, promoción y educación del sector.
+          </p>
+        </div>
+
+        <div class="bg-surface p-7 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center font-bold text-xl mb-4">3</div>
+          <h3 class="text-xl font-bold text-navy mb-2">Valores Clave</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Las entidades solidarias promueven la <strong>ayuda mutua, equidad, responsabilidad, democracia, igualdad y solidaridad</strong>, reinvirtiendo sus excedentes en el bienestar de sus asociados y el desarrollo de la comunidad.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organizaciones -->
+  <section id="organizaciones" class="py-16 lg:py-24 bg-surface border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy">Organizaciones Solidarias</h2>
+        <p class="mt-3 text-slate-600">Filtra para explorar las principales figuras asociativas presentes en Colombia.</p>
+      </div>
+
+      <!-- Filtros -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10" id="org-filters">
+        <button data-filter="all" class="filter-btn bg-emeraldSolid text-white font-semibold px-5 py-2.5 rounded-full text-sm transition">Todas</button>
+        <button data-filter="cooperativa" class="filter-btn bg-white text-slate-700 border border-slate-300 hover:border-emeraldSolid font-semibold px-5 py-2.5 rounded-full text-sm transition">Cooperativas</button>
+        <button data-filter="fondo" class="filter-btn bg-white text-slate-700 border border-slate-300 hover:border-emeraldSolid font-semibold px-5 py-2.5 rounded-full text-sm transition">Fondos de Empleados</button>
+        <button data-filter="mutual" class="filter-btn bg-white text-slate-700 border border-slate-300 hover:border-emeraldSolid font-semibold px-5 py-2.5 rounded-full text-sm transition">Asociaciones Mutuales</button>
+      </div>
+
+      <!-- Tarjetas -->
+      <div class="grid md:grid-cols-3 gap-8" id="org-grid">
+        <article data-category="cooperativa" class="org-card bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full mb-4">Cooperativa</span>
+            <h3 class="text-xl font-bold text-navy mb-2">Cooperativas</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+              Empresas asociativas sin ánimo de lucro en las cuales los trabajadores o los usuarios son simultáneamente los aportantes y gestores, creadas para producir o distribuir bienes y servicios.
+            </p>
+            <ul class="text-xs text-slate-500 space-y-1">
+              <li>• Tipos: Especializadas, multiactivas e integrales.</li>
+              <li>• Principio: Un asociado = un voto.</li>
+            </ul>
+          </div>
+          <a href="#glosario" class="mt-6 inline-block text-center bg-navy hover:bg-petrol text-white text-sm font-semibold py-2.5 rounded-xl transition">Ver en glosario</a>
+        </article>
+
+        <article data-category="fondo" class="org-card bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-sky-100 text-sky-800 text-xs font-bold px-3 py-1 rounded-full mb-4">Fondo de Empleados</span>
+            <h3 class="text-xl font-bold text-navy mb-2">Fondos de Empleados</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+              Empresas asociativas conformadas por trabajadores dependientes de una misma empresa, sector o entidad, orientadas a fomentar el ahorro y otorgar créditos y beneficios de bienestar.
+            </p>
+            <ul class="text-xs text-slate-500 space-y-1">
+              <li>• Aportes periódicos por nómina o pago directo.</li>
+              <li>• Tasas de crédito competitivas para asociados.</li>
+            </ul>
+          </div>
+          <a href="#glosario" class="mt-6 inline-block text-center bg-navy hover:bg-petrol text-white text-sm font-semibold py-2.5 rounded-xl transition">Ver en glosario</a>
+        </article>
+
+        <article data-category="mutual" class="org-card bg-white rounded-2xl border border-slate-200 p-7 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block bg-teal-100 text-teal-800 text-xs font-bold px-3 py-1 rounded-full mb-4">Asociación Mutual</span>
+            <h3 class="text-xl font-bold text-navy mb-2">Asociaciones Mutuales</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+              Personas jurídicas de derecho privado constituidas libre y democráticamente por personas naturales, inspiradas en la solidaridad para brindarse ayuda recíproca frente a riesgos eventuales.
+            </p>
+            <ul class="text-xs text-slate-500 space-y-1">
+              <li>• Servicios de salud, previsión y asistencia.</li>
+              <li>• Enfoque directo en protección mutua.</li>
+            </ul>
+          </div>
+          <a href="#glosario" class="mt-6 inline-block text-center bg-navy hover:bg-petrol text-white text-sm font-semibold py-2.5 rounded-xl transition">Ver en glosario</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Multimedia -->
+  <section id="multimedia" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy">Recursos Multimedia</h2>
+        <p class="mt-3 text-slate-600">Contenidos audiovisuales e infografías generadas con herramientas de inteligencia artificial.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Audio -->
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Audio / Jingle IA</span>
+            <h3 class="text-lg font-bold text-navy mt-1 mb-3">Pista Sonora Solidaria</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Reproductor HTML5 listo para enlazar tu archivo <code class="bg-slate-200 px-1.5 py-0.5 rounded text-xs">assets/jingle_solidario.mp3</code>.
+            </p>
+            <audio controls class="w-full mb-4">
+              <source src="assets/jingle_solidario.mp3" type="audio/mpeg" />
+              Tu navegador no soporta audio HTML5.
+            </audio>
+          </div>
+          <button id="demo-audio-btn" class="w-full bg-emeraldSolid hover:bg-teal-800 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+            ▶ Reproducir demo sonora (JS)
+          </button>
+        </div>
+
+        <!-- Video -->
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-petrol">Video / Cápsula IA</span>
+            <h3 class="text-lg font-bold text-navy mt-1 mb-3">¿Cómo funciona el sector?</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Contenedor HTML5 listo para tu archivo <code class="bg-slate-200 px-1.5 py-0.5 rounded text-xs">assets/capsula_economia_solidaria.mp4</code>.
+            </p>
+            <div class="bg-slate-200 rounded-xl overflow-hidden border border-slate-300">
+              <video controls class="w-full h-40 object-cover bg-slate-900">
+                <source src="assets/capsula_economia_solidaria.mp4" type="video/mp4" />
+                Tu navegador no soporta video HTML5.
+              </video>
+            </div>
+          </div>
+          <p class="text-xs text-slate-500 mt-3">Duración recomendada: 30 – 60 segundos.</p>
+        </div>
+
+        <!-- Infografías -->
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-700">Infografías IA</span>
+            <h3 class="text-lg font-bold text-navy mt-1 mb-3">Galería Educativa</h3>
+            <ul class="space-y-3 text-sm text-slate-700 mt-4">
+              <li class="p-3 bg-white rounded-xl border border-slate-200">
+                <strong>1. Principios Solidarios:</strong> Resumen visual de los valores de la Ley 454 de 1998.
+              </li>
+              <li class="p-3 bg-white rounded-xl border border-slate-200">
+                <strong>2. Mapa Comparativo:</strong> Diferencias entre cooperativas, fondos y mutuales.
+              </li>
+              <li class="p-3 bg-white rounded-xl border border-slate-200">
+                <strong>3. Beneficios de Asociarse:</strong> Ahorro, crédito justo y bienestar comunitario.
+              </li>
+            </ul>
+          </div>
+          <p class="text-xs text-slate-500 mt-4">Créditos: Piezas organizadas en Google Drive (<code class="text-[11px]">03_Recursos_IA_Textos_Imagenes/</code>).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiz Interactivo -->
+  <section id="quiz" class="py-16 lg:py-24 bg-surface border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy">Quiz Interactivo</h2>
+        <p class="mt-3 text-slate-600">Pon a prueba tus conocimientos sobre economía solidaria en 5 preguntas rápidas.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-500 mb-2">
+          <span id="quiz-counter">Pregunta 1 de 5</span>
+          <span id="quiz-percent">20%</span>
+        </div>
+        <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden mb-6">
+          <div id="quiz-progress" class="h-full bg-emeraldSolid transition-all duration-300" style="width: 20%;"></div>
+        </div>
+
+        <div id="quiz-body">
+          <h3 id="quiz-question" class="text-lg sm:text-xl font-bold text-navy mb-5"></h3>
+          <div id="quiz-options" class="space-y-3"></div>
+          <p id="quiz-feedback" class="mt-4 text-sm font-medium hidden"></p>
+          <div class="mt-6 flex justify-end">
+            <button id="quiz-next" class="hidden bg-navy hover:bg-petrol text-white font-semibold px-6 py-2.5 rounded-xl text-sm transition">
+              Siguiente pregunta →
+            </button>
+          </div>
+        </div>
+
+        <div id="quiz-result" class="hidden text-center py-6">
+          <h3 class="text-2xl font-bold text-navy">¡Quiz finalizado!</h3>
+          <p id="quiz-score-text" class="mt-3 text-lg text-slate-700"></p>
+          <button id="quiz-retry" class="mt-6 bg-emeraldSolid hover:bg-teal-800 text-white font-semibold px-6 py-2.5 rounded-xl text-sm transition">
+            Reintentar quiz
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Glosario -->
+  <section id="glosario" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy">Glosario Solidario</h2>
+        <p class="mt-3 text-slate-600">Busca rápidamente los términos esenciales del sector solidario.</p>
+      </div>
+
+      <div class="max-w-md mx-auto mb-8">
+        <input
+          id="glossary-search"
+          type="text"
+          placeholder="Buscar término (ej. cooperativa, excedentes...)"
+          class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emeraldSolid text-sm"
+        />
+      </div>
+
+      <div id="glossary-list" class="grid sm:grid-cols-2 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 lg:py-24 bg-surface border-t border-slate-200">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy">Contacto</h2>
+        <p class="mt-3 text-slate-600">¿Tienes dudas o sugerencias sobre el portal? Envíanos un mensaje.</p>
+      </div>
+
+      <form id="contact-form" novalidate class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-5">
+        <div>
+          <label for="nombre" class="block text-sm font-semibold text-slate-700 mb-1">Nombre completo</label>
+          <input id="nombre" type="text" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emeraldSolid text-sm" placeholder="Tu nombre" />
+        </div>
+        <div>
+          <label for="correo" class="block text-sm font-semibold text-slate-700 mb-1">Correo electrónico</label>
+          <input id="correo" type="email" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emeraldSolid text-sm" placeholder="correo@ejemplo.com" />
+        </div>
+        <div>
+          <label for="mensaje" class="block text-sm font-semibold text-slate-700 mb-1">Mensaje</label>
+          <textarea id="mensaje" rows="4" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emeraldSolid text-sm" placeholder="Escribe tu consulta..."></textarea>
+        </div>
+        <button type="submit" class="w-full bg-navy hover:bg-petrol text-white font-semibold py-3 rounded-xl transition">
+          Enviar mensaje
+        </button>
+        <p id="form-feedback" class="text-sm font-medium text-center hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy text-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-2 text-sm">
+      <p class="font-bold text-white">Economía Solidaria al Alcance — ACA Informática y Convergencia Tecnológica (CUN 2026)</p>
+      <p>Estudiante: Angela Patricia Parra Gonzalez | Recursos multimedia y documentación generados con apoyo de IA.</p>
+      <p>
+        <a href="https://drive.google.com/file/d/1KRbv909fL82rlMK8pa9bTGJBUNZ0sPua/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-medium">
+          Acceder a carpeta colaborativa en Google Drive
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Menú móvil
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Filtros de organizaciones
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const orgCards = document.querySelectorAll('.org-card');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-emeraldSolid', 'text-white');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+        });
+        btn.classList.add('bg-emeraldSolid', 'text-white');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-300');
+
+        orgCards.forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Demo sonora con Web Audio API (sin dependencias externas)
+    document.getElementById('demo-audio-btn').addEventListener('click', () => {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      const ctx = new AudioCtx();
+      const notes = [261.63, 329.63, 392.00, 523.25];
+      notes.forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.1, ctx.currentTime + idx * 0.25);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.25 + 0.35);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + idx * 0.25);
+        osc.stop(ctx.currentTime + idx * 0.25 + 0.35);
+      });
+    });
+
+    // Quiz interactivo
+    const questions = [
+      {
+        q: "¿Cuál es la ley que define el marco conceptual de la economía solidaria en Colombia?",
+        options: ["Ley 100 de 1993", "Ley 454 de 1998", "Ley 1258 de 2008"],
+        answer: 1
+      },
+      {
+        q: "¿Qué entidad vigila y supervisa a las organizaciones de economía solidaria en Colombia?",
+        options: ["Superintendencia de la Economía Solidaria", "Ministerio de Hacienda únicamente", "Cámara de Comercio"],
+        answer: 0
+      },
+      {
+        q: "¿Cómo se toman las decisiones en una cooperativa respecto al derecho al voto?",
+        options: ["Según el monto de dinero aportado", "Un asociado equivale a un voto", "Solo vota el gerente"],
+        answer: 1
+      },
+      {
+        q: "¿Quiénes conforman principalmente un Fondo de Empleados?",
+        options: ["Inversionistas extranjeros", "Trabajadores dependientes de una misma empresa o sector", "Solo estudiantes universitarios"],
+        answer: 1
+      },
+      {
+        q: "¿Cuál es el fin principal de una Asociación Mutual?",
+        options: ["Maximizar ganancias en la bolsa", "Brindarse ayuda recíproca frente a riesgos eventuales", "Vender franquicias comerciales"],
+        answer: 1
+      }
+    ];
+
+    let currentQ = 0;
+    let score = 0;
+    const qEl = document.getElementById('quiz-question');
+    const optEl = document.getElementById('quiz-options');
+    const feedbackEl = document.getElementById('quiz-feedback');
+    const nextBtn = document.getElementById('quiz-next');
+    const counterEl = document.getElementById('quiz-counter');
+    const percentEl = document.getElementById('quiz-percent');
+    const progressEl = document.getElementById('quiz-progress');
+    const quizBody = document.getElementById('quiz-body');
+    const quizResult = document.getElementById('quiz-result');
+    const scoreText = document.getElementById('quiz-score-text');
+
+    function renderQuestion() {
+      const item = questions[currentQ];
+      qEl.textContent = item.q;
+      counterEl.textContent = `Pregunta ${currentQ + 1} de ${questions.length}`;
+      const pct = Math.round(((currentQ + 1) / questions.length) * 100);
+      percentEl.textContent = `${pct}%`;
+      progressEl.style.width = `${pct}%`;
+      feedbackEl.classList.add('hidden');
+      nextBtn.classList.add('hidden');
+      optEl.innerHTML = '';
+
+      item.options.forEach((opt, idx) => {
+        const btn = document.createElement('button');
+        btn.textContent = opt;
+        btn.className = "w-full text-left px-4 py-3 rounded-xl border border-slate-300 hover:border-emeraldSolid hover:bg-emerald-50 text-sm font-medium transition";
+        btn.addEventListener('click', () => handleAnswer(idx, btn));
+        optEl.appendChild(btn);
+      });
+    }
+
+    function handleAnswer(selectedIdx, btn) {
+      const correctIdx = questions[currentQ].answer;
+      const allBtns = optEl.querySelectorAll('button');
+      allBtns.forEach(b => b.disabled = true);
+
+      if (selectedIdx === correctIdx) {
+        score++;
+        btn.classList.add('bg-emerald-100', 'border-emerald-600', 'text-emerald-900');
+        feedbackEl.textContent = "¡Correcto!";
+        feedbackEl.className = "mt-4 text-sm font-semibold text-emerald-700";
+      } else {
+        btn.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-900');
+        allBtns[correctIdx].classList.add('bg-emerald-100', 'border-emerald-600', 'text-emerald-900');
+        feedbackEl.textContent = `Incorrecto. La respuesta correcta es: "${questions[currentQ].options[correctIdx]}".`;
+        feedbackEl.className = "mt-4 text-sm font-semibold text-rose-700";
+      }
+      feedbackEl.classList.remove('hidden');
+      nextBtn.classList.remove('hidden');
+    }
+
+    nextBtn.addEventListener('click', () => {
+      currentQ++;
+      if (currentQ < questions.length) {
+        renderQuestion();
+      } else {
+        quizBody.classList.add('hidden');
+        quizResult.classList.remove('hidden');
+        scoreText.textContent = `Obtuviste ${score} de ${questions.length} respuestas correctas.`;
+      }
+    });
+
+    document.getElementById('quiz-retry').addEventListener('click', () => {
+      currentQ = 0;
+      score = 0;
+      quizResult.classList.add('hidden');
+      quizBody.classList.remove('hidden');
+      renderQuestion();
+    });
+
+    renderQuestion();
+
+    // Glosario
+    const glossaryTerms = [
+      { term: "Asociado", def: "Persona natural o jurídica que se vincula voluntariamente a una organización solidaria aportando recursos y participando en su gestión." },
+      { term: "Autogestión", def: "Capacidad de los propios asociados para dirigir, administrar y controlar democráticamente su organización." },
+      { term: "Cooperativa", def: "Empresa asociativa sin ánimo de lucro orientada a producir o distribuir bienes y servicios para sus asociados y la comunidad." },
+      { term: "Excedentes", def: "Resultado económico positivo de la gestión solidaria, el cual se reinvierte en reservas, educación y bienestar común." },
+      { term: "Fondo de Empleados", def: "Asociación conformada por trabajadores dependientes de una misma empresa o sector para fomentar el ahorro y el crédito." },
+      { term: "Ley 454 de 1998", def: "Norma colombiana que determina el marco conceptual de la economía solidaria y crea la Supersolidaria." },
+      { term: "Mutualidad", def: "Principio de ayuda recíproca mediante el cual los asociados comparten riesgos eventuales y prestan servicios de protección." },
+      { term: "Supersolidaria", def: "Superintendencia de la Economía Solidaria, entidad estatal encargada de inspeccionar, vigilar y controlar el sector." }
+    ];
+
+    const glossaryList = document.getElementById('glossary-list');
+    const glossarySearch = document.getElementById('glossary-search');
+
+    function renderGlossary(query = '') {
+      const q = query.toLowerCase().trim();
+      const filtered = glossaryTerms.filter(item =>
+        item.term.toLowerCase().includes(q) || item.def.toLowerCase().includes(q)
+      );
+      glossaryList.innerHTML = filtered.length
+        ? filtered.map(item => `
+            <div class="bg-surface p-5 rounded-xl border border-slate-200">
+              <h3 class="font-bold text-navy mb-1">${item.term}</h3>
+              <p class="text-sm text-slate-600">${item.def}</p>
+            </div>
+          `).join('')
+        : `<p class="text-sm text-slate-500 col-span-2 text-center py-6">No se encontraron términos que coincidan con "${query}".</p>`;
+    }
+
+    glossarySearch.addEventListener('input', e => renderGlossary(e.target.value));
+    renderGlossary();
+
+    // Validación de formulario
+    const form = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const correo = document.getElementById('correo').value.trim();
+      const mensaje = document.getElementById('mensaje').value.trim();
+
+      if (!nombre || !correo || !mensaje || !correo.includes('@')) {
+        formFeedback.textContent = "Por favor completa todos los campos con un correo electrónico válido.";
+        formFeedback.className = "text-sm font-semibold text-center text-rose-700";
+        formFeedback.classList.remove('hidden');
+        return;
+      }
+
+      formFeedback.textContent = `¡Gracias, ${nombre}! Tu mensaje ha sido registrado correctamente.`;
+      formFeedback.className = "text-sm font-semibold text-center text-emerald-700";
+      formFeedback.classList.remove('hidden');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
